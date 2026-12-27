@@ -14,13 +14,13 @@ The v1.0.3 source update is available in the ChaosGate fork:
 - Character preferences are restored when switching characters or restarting.
 - Existing class defaults and global/other-player voice settings are preserved.
 
-Automated tests passed. Live character-switching verification is pending.
+Automated tests passed, and in-game character switching and No Voice were confirmed by the author.
 
 **[View v1.0.3 plugin source and documentation](https://github.com/HaseoSora/ChaosGate/tree/bdde565b57303754ac5b93377ba4a3a1a2b6c405/examples/SkillVoiceCallouts)**
 
 [View the source update commit](https://github.com/HaseoSora/ChaosGate/commit/bdde565b57303754ac5b93377ba4a3a1a2b6c405)
 
-The public ChaosGate plugin registry currently references v1.0.2; v1.0.3 is a source update until the registry is updated. See the [official plugin submission](https://github.com/dotChaosGate/plugins/blob/main/submissions/SkillVoiceCallouts/manifest.json).
+The v1.0.3 update passed the official automated check and build and was [automatically merged](https://github.com/dotChaosGate/plugins/pull/11) into the ChaosGate plugin registry. It will be available through the plugin manager once the signed plugin release is published. See the [official plugin submission](https://github.com/dotChaosGate/plugins/blob/main/submissions/SkillVoiceCallouts/manifest.json).
 
 ## Voice pack download
 
