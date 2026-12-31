@@ -4,27 +4,20 @@ Optional lossless voice pack for the ChaosGate Skill Voice Callouts plugin.
 
 The plugin adds English and Japanese skill and spell voice callouts, with selectable character voices, previews, independent volume controls, and optional other-player callouts.
 
-## Plugin update — v1.0.3
+## Skill Voice Callouts v1.0.10
 
-The v1.0.3 source update is available in the ChaosGate fork:
+This update supports Epitaph 0.1.825a_1 and adds experimental party voices.
+Enable **other-player skill callouts** and **Use saved class voices for party members only**.
+Each recognized teammate gets a random voice from their class, with no gender restriction.
+You can choose a different voice or **No Voice** for each teammate. Choices are saved locally per character, class and language. Your personal voice stays independent.
 
-- Added **No Voice** to all six character classes.
-- Voice selections are saved per character, including characters of the same class.
-- English and Japanese voice preferences are remembered separately; No Voice applies to both languages.
-- Character preferences are restored when switching characters or restarting.
-- Existing class defaults and global/other-player voice settings are preserved.
+Party playback needs more in-game testing. If a callout is missing or uses the wrong voice, [report it here](https://github.com/HaseoSora/Skill-Voice-Callouts/issues) with your game version, teammate class, skill and what you heard. Please keep private keys and configuration files out of reports.
 
-Automated tests passed, and in-game character switching and No Voice were confirmed by the author.
-
-**[View v1.0.3 plugin source and documentation](https://github.com/HaseoSora/ChaosGate/tree/bdde565b57303754ac5b93377ba4a3a1a2b6c405/examples/SkillVoiceCallouts)**
-
-[View the source update commit](https://github.com/HaseoSora/ChaosGate/commit/bdde565b57303754ac5b93377ba4a3a1a2b6c405)
-
-The v1.0.3 update passed the official automated check and build and was [automatically merged](https://github.com/dotChaosGate/plugins/pull/11) into the ChaosGate plugin registry. It will be available through the plugin manager once the signed plugin release is published. See the [official plugin submission](https://github.com/dotChaosGate/plugins/blob/main/submissions/SkillVoiceCallouts/manifest.json).
+[Registry update and build status](https://github.com/dotChaosGate/plugins/pull/59) · [Plugin source and documentation](https://github.com/HaseoSora/ChaosGate/tree/e27135d87fd80404098dd0469cec884b69bb3630/examples/SkillVoiceCallouts)
 
 ## Voice pack download
 
-The existing lossless voice pack is still compatible. No new audio archive is required for v1.0.3.
+The existing lossless voice pack is still compatible. No new audio archive is required for v1.0.10.
 
 **[Download the lossless voice pack](https://github.com/HaseoSora/Skill-Voice-Callouts/releases/tag/voice-pack-v1)**
 
